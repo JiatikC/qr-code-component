@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+  
+  <title>Frontend Mentor | QR code component</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    * {
+        font-family: 'Outfit', sans-serif;
+        font-size: 15px;
+    }
+
+    .background {
+        background-color: hsl(212, 45%, 89%);
+    }
+
+    .container {
+        background-color: hsl(0, 0%, 100%);
+        border-radius: 20px;
+        gap: 24px;
+        padding: 16px 16px 40px 16px;
+        box-shadow: 0px 25px 25px rgba(0, 0, 0, 0.0477);
+        width: 320px;
+    }
+
+    .container-img {
+        width: 288px;
+        border-radius: 10px;
+    }
+
+    .container-content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+        padding: 0 16px;
+    }
+
+    .container-title {
+        color: hsl(218, 44%, 22%);
+        font-size: 22px;
+        font-weight: 700;
+        line-height: 120%;
+        text-align: center;
+    }
+
+    .container-description {
+        color: hsl(216, 15%, 48%);
+        font-size: 15px;
+        line-height: 140%;
+        text-align: center;
+    }
+
+    .attribution {
+        font-size: 11px;
+        text-align: center;
+    }
+  </style>
+
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+
+    <main class="background flex items-center justify-center h-screen p-4">
+        <div class="container flex flex-col items-center">
+            <img src="./images/image-qr-code.png" alt="QR code" class="container-img">
+            <div class="container-content">
+                <h1 class="container-title">Improve your front-end skills by building projects</h1>
+                <p class="container-description">Scan the QR code to visit Frontend Mentor and take your coding skills to the next level</p>
+            </div>
+        </div>
+    </main>
+  
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io/learning-paths/getting-started-on-frontend-mentor-XJhRWRREZd/challenge/65e6f48617e502f0b6ca3cfe/start">Frontend Mentor</a>. 
+    Coded by <a href="https://www.frontendmentor.io/profile/JiatikC">Jiatik Choiriyah</a>.
+  </footer>
+</body>
+</html>
